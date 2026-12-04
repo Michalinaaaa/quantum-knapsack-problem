@@ -1,0 +1,7 @@
+qiskit
+qiskit-algorithms
+numpy
+scipy
+pandas
+matplotlib
+pylatexenc
